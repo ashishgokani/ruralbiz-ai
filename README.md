@@ -2,7 +2,7 @@
 
 **Hyper-Local Business Feasibility & Financial Structuring Assistant for Rural India**
 
-> Built for **MSU Hackathon 2026-27**
+> Built for **MSU Hackathrone 2026-27**
 >
 > **Team Name:** `_______________`
 
@@ -285,5 +285,5 @@ npm run preview
 ---
 
 <p align="center">
-  Built with purpose for rural entrepreneurship · <strong>MSU Hackathon 2026-27</strong>
+  Built with purpose for rural entrepreneurship · <strong>MSU Hackathrone 2026-27</strong>
 </p>
