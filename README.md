@@ -1,6 +1,6 @@
 # RuralBiz AI
 
-**Hyper-Local Business Feasibility & Financial Structuring Assistant for Rural India**
+**AI-Driven Hyper-Local Business Advisory and Financial Structuring Assistant for Rural Micro-Entrepreneurs**
 
 > Built for **MSU Hackathrone 2026-27**
 >
