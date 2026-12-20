@@ -4,7 +4,7 @@
 
 > Built for **MSU Hackathrone 2026-27**
 >
-> **Team Name:** `_______________`
+> **Team Name:** `ZeroDeadlock`
 
 ---
 
